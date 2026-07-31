@@ -1,0 +1,149 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "HSMC_CLKOUT_P1",
+					"strict" : false
+				},
+				{
+					"name" : "LEDR[0]",
+					"strict" : false
+				},
+				{
+					"name" : "LEDR[1]",
+					"strict" : false
+				},
+				{
+					"name" : "LEDR[2]",
+					"strict" : false
+				},
+				{
+					"name" : "HSMC_TX_D_P[8]",
+					"strict" : false
+				},
+				{
+					"name" : "HSMC_TX_D_P[9]",
+					"strict" : false
+				},
+				{
+					"name" : "HSMC_TX_D_P[10]",
+					"strict" : false
+				},
+				{
+					"name" : "HSMC_TX_D_P[11]",
+					"strict" : false
+				},
+				{
+					"name" : "HSMC_TX_D_P[12]",
+					"strict" : false
+				},
+				{
+					"name" : "HSMC_TX_D_P[13]",
+					"strict" : false
+				},
+				{
+					"name" : "HSMC_TX_D_P[14]",
+					"strict" : false
+				},
+				{
+					"name" : "HSMC_TX_D_N[8]",
+					"strict" : false
+				},
+				{
+					"name" : "HSMC_TX_D_N[9]",
+					"strict" : false
+				},
+				{
+					"name" : "HSMC_TX_D_N[10]",
+					"strict" : false
+				},
+				{
+					"name" : "HSMC_TX_D_N[11]",
+					"strict" : false
+				},
+				{
+					"name" : "HSMC_TX_D_N[12]",
+					"strict" : false
+				},
+				{
+					"name" : "HSMC_TX_D_N[13]",
+					"strict" : false
+				},
+				{
+					"name" : "HSMC_TX_D_N[14]",
+					"strict" : false
+				},
+				{
+					"name" : "CLOCK_50",
+					"strict" : false
+				},
+				{
+					"name" : "KEY[0]",
+					"strict" : false
+				},
+				{
+					"name" : "SW[0]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_A_DATA[0]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_A_DATA[1]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_A_DATA[2]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_A_DATA[3]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_A_DATA[4]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_A_DATA[5]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_A_DATA[6]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_A_DATA[7]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_A_DATA[8]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_A_DATA[9]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_A_DATA[10]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_A_DATA[11]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_A_DATA[12]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_A_DATA[13]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

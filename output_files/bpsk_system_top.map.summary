@@ -1,0 +1,17 @@
+Analysis & Synthesis Status : Successful - Fri Jul 31 02:08:04 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : bpsk_system_top
+Top-level Entity Name : bpsk_system_top
+Family : Cyclone V
+Logic utilization (in ALMs) : N/A
+Total registers : 193
+Total pins : 78
+Total virtual pins : 0
+Total block memory bits : 4,306
+Total DSP Blocks : 1
+Total HSSI RX PCSs : 0
+Total HSSI PMA RX Deserializers : 0
+Total HSSI TX PCSs : 0
+Total HSSI PMA TX Serializers : 0
+Total PLLs : 0
+Total DLLs : 0
